@@ -35,3 +35,17 @@ h1{
     cursor: pointer;
     background-color: grey;
 }
+.navbar{
+    border:2px solid rgb(0, 0, 0);
+    text-align: center;
+    padding: 20px;
+    background-color: rgb(242, 249, 108);
+}
+.navbar a {
+    padding: 15px;
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    margin: 0 10px;
+    cursor: pointer;
+}
